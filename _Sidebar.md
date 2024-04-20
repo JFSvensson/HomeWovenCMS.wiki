@@ -1,12 +1,18 @@
-### [Homepage](/Home.md)
+# [Homepage](/Home.md)
 
-#### Documentation
+## Documentation
+- [Architecture](Architecture)
 
-#### Sprint
+## Sprint
 - [2024 - 14](sprint_2024-14)
 - [2024 - 15](sprint_2024-15)
-- [2024 - 16](https://github.com/JFSvensson/HomeWovenCMS/wiki/sprint_2024-16.md)
-- [2024 - 17](https://github.com/JFSvensson/HomeWovenCMS/wiki/sprint_2024-17.md)
+- [2024 - 16](sprint_2024-16)
+- [2024 - 17](sprint_2024-17)
 
-### Testing
+- [2024 - 18](sprint_2024-18)
+- [2024 - 19](sprint_2024-19)
+- [2024 - 20](sprint_2024-20)
+- [2024 - 21](sprint_2024-21)
+
+## Testing
 -  
